@@ -1,0 +1,67 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 20,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "base",
+      "hidden": true,
+      "generator": "Visual Studio 17 2022",
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_CXX_STANDARD": "17"
+      }
+    },
+    {
+      "name": "tests",
+      "inherits": "base",
+      "displayName": "Tests only",
+      "cacheVariables": {
+        "OPENGL_LINES_BUILD_APP": "OFF",
+        "OPENGL_LINES_BUILD_TESTS": "ON"
+      }
+    },
+    {
+      "name": "app",
+      "inherits": "base",
+      "displayName": "App with vcpkg dependencies",
+      "cacheVariables": {
+        "OPENGL_LINES_BUILD_APP": "ON",
+        "OPENGL_LINES_BUILD_TESTS": "ON"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "tests-debug",
+      "configurePreset": "tests",
+      "configuration": "Debug"
+    },
+    {
+      "name": "app-debug",
+      "configurePreset": "app",
+      "configuration": "Debug"
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "tests-debug",
+      "configurePreset": "tests",
+      "configuration": "Debug",
+      "output": {
+        "outputOnFailure": true
+      }
+    },
+    {
+      "name": "app-debug",
+      "configurePreset": "app",
+      "configuration": "Debug",
+      "output": {
+        "outputOnFailure": true
+      }
+    }
+  ]
+}

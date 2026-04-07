@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="I:\codex\OpenGL_Lines\third_party\glew-release-build\CMakeFiles\8c5776aa675885f1008769ae6b1ce23c\uninstall.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="I:\codex\OpenGL_Lines\third_party\glew-2.3.1\build\cmake\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="I:\codex\OpenGL_Lines\third_party\glew-release-build\CMakeFiles\uninstall" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{E88171EC-F959-3C89-9157-BBD40FC60DCF}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

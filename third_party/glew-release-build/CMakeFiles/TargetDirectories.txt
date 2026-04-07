@@ -1,0 +1,6 @@
+I:/codex/OpenGL_Lines/third_party/glew-release-build/CMakeFiles/glew.dir
+I:/codex/OpenGL_Lines/third_party/glew-release-build/CMakeFiles/glew_s.dir
+I:/codex/OpenGL_Lines/third_party/glew-release-build/CMakeFiles/uninstall.dir
+I:/codex/OpenGL_Lines/third_party/glew-release-build/CMakeFiles/INSTALL.dir
+I:/codex/OpenGL_Lines/third_party/glew-release-build/CMakeFiles/ALL_BUILD.dir
+I:/codex/OpenGL_Lines/third_party/glew-release-build/CMakeFiles/ZERO_CHECK.dir

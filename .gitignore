@@ -1,0 +1,13 @@
+build/
+build_app_check/
+build_app_check_local_glfw/
+build_full_local_deps/
+.vs/
+*.user
+*.suo
+*.vcxproj.user
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.log
